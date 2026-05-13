@@ -1,0 +1,223 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #03001a;
+  color: #d1d0f5;
+  margin: 0;
+  padding: 20px;
+}
+
+/* INDEX */
+.encabezado {
+  background-color: #2c1cb7;
+  padding: 18px 24px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.encabezado h1 {
+  color: white;
+  font-size: 1.6rem;
+  margin: 0;
+}
+
+.btn-editar {
+  background: #06007f;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.btn-editar:hover {
+  background: #24009a;
+}
+
+.titulo-seccion {
+  text-align: center;
+  color: #9aa1ef;
+  margin-bottom: 20px;
+  font-size: 0.9rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.lista-problemas {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 12px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.tarjeta {
+  background-color: #03002a;
+  border: 1px solid #00067f;
+  border-radius: 10px;
+  padding: 20px 12px;
+  text-align: center;
+  text-decoration: none;
+  color: #f5d0d0;
+  display: block;
+  transition: background 0.2s;
+}
+
+.tarjeta:hover {
+  background-color: #00013d;
+  border-color: #3b35e5;
+}
+
+.tarjeta .numero {
+  display: block;
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #a89aef;
+  margin-bottom: 6px;
+}
+
+.tarjeta p {
+  font-size: 0.82rem;
+  color: #a78fd4;
+  margin: 0;
+}
+
+/* PAGINAS DE PROBLEMAS */
+.pagina {
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+.barra-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.nombre-nav {
+  font-size: 0.95rem;
+  color: #d48f8f;
+}
+
+.btn-inicio {
+  background-color: #261cb7;
+  color: white;
+  padding: 9px 15px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+.btn-inicio:hover {
+  background-color: #28007f;
+}
+
+.caja-problema {
+  background-color: hsl(259, 100%, 8%);
+  border: 1px solid #0f007f;
+  border-radius: 14px;
+  padding: 28px;
+}
+
+.caja-problema h2 {
+  color: #9aa9ef;
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+.descripcion {
+  color: #8f9dd4;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  padding-left: 10px;
+  border-left: 3px solid #1c29b7;
+}
+
+.imagen-referencia {
+  width: 100%;
+  max-height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  font-size: 0.85rem;
+  color: #918fd4;
+  margin-top: 14px;
+  margin-bottom: 4px;
+}
+
+input {
+  width: 100%;
+  padding: 10px 12px;
+  background-color: #09001a;
+  border: 1px solid #0f007f;
+  border-radius: 8px;
+  color: #d6d0f5;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+input:focus {
+  outline: none;
+  border-color: #3e35e5;
+}
+
+.btn-calcular {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  background-color: #2e1cb7;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-calcular:hover {
+  background-color: #1c007f;
+}
+
+/* RESULTADO */
+.resultado {
+  display: none;
+  margin-top: 20px;
+  background-color: #04001a;
+  border: 1px solid #3835e5;
+  border-radius: 10px;
+  padding: 16px 20px;
+}
+
+.resultado h3 {
+  color: #ae9aef;
+  margin-bottom: 10px;
+  font-size: 1rem;
+}
+
+.resultado p {
+  color: #958fd4;
+  margin-bottom: 6px;
+  font-size: 0.95rem;
+}
+
+.resultado p strong {
+  color: #d4d0f5;
+}
+
+.resultado .total {
+  color: #a49aef;
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #0f007f;
+}
